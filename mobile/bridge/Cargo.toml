@@ -1,0 +1,11 @@
+[package]
+name = "reimu-mobile-bridge"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+[lib]
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+reimu-mobile-core = { path = "../core" }
+serde_json = "1"

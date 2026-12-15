@@ -1,0 +1,11 @@
+[package]
+name = "reimu-android-probe"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+[workspace]
+[dependencies]
+reimu-mobile-core = { path = "../core" }
+[target.'cfg(target_os = "android")'.dependencies]
+dioxus = { version = "=0.7.10", default-features = false, features = ["minimal", "mobile"] }

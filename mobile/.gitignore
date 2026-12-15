@@ -1,0 +1,10 @@
+/target/
+/artifacts/
+/android/target/
+/harmony/.hvigor/
+/harmony/oh_modules/
+/harmony/entry/build/
+/harmony/local.properties
+/harmony/.idea/
+/harmony/entry/.cxx/
+/harmony/entry/oh_modules/

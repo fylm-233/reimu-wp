@@ -1,0 +1,44 @@
+[package]
+name = "reimu-wp"
+version = "0.1.0"
+edition = "2021"
+description = "Independent WP-inspired adaptive Reimu Player UI validation"
+publish = false
+license = "MIT"
+
+[workspace]
+members = ["vendor/reimu-core"]
+resolver = "2"
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+rand = "0.9"
+dioxus = { version = "0.7", features = ["desktop"] }
+reimuplayer = { package = "reimu-core", path = "vendor/reimu-core" }
+rfd = "0.15"
+tokio = { version = "1", features = ["time"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+base64 = "0.22"
+lofty = "0.25"
+
+qrcode = { version = "0.14", default-features = false, features = ["svg"] }
+
+md-5 = "0.10"
+
+[features]
+test-fixtures = []
+
+[profile.dev]
+debug = 1
+
+
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62.2", features = [
+    "Media", "Win32_Foundation", "Win32_Security", "Win32_System_Threading", "Win32_System_Com", "Win32_System_WinRT",
+    "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"
+] }

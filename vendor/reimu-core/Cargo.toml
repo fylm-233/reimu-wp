@@ -1,0 +1,22 @@
+[package]
+name = "reimu-core"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+
+[lib]
+name = "reimuplayer"
+
+[dependencies]
+rodio = { version = "0.23", default-features = false, features = ["playback", "mp3", "flac", "wav", "vorbis", "tracing"] }
+lofty = "0.25"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+ncm-api-rs = "=0.1.0"
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "fs", "io-util", "sync"] }
+md-5 = "0.10"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+

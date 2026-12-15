@@ -1,0 +1,5 @@
+[application]
+name = "Reimu Mobile Probe"
+[bundle]
+identifier = "io.reimu.player.mobileprobe"
+publisher = "Reimu"

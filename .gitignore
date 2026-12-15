@@ -1,0 +1,17 @@
+/target/
+/outputs/
+/data/
+*.log
+
+
+# Local credentials and machine settings
+.env
+.env.*
+!.env.example
+*.session.bin
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
+*.key
